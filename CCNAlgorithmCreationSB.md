@@ -1,1 +1,1 @@
-Documentation of the creation of an algorithm for a conculated neural network for the flappy-bird game.
+Documentation of the creation of an algorithm for a Convoluted Neural Network for the flappy-bird game.
