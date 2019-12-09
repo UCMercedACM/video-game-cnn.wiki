@@ -1,0 +1,1 @@
+To start, I added the birds y position and y velocity to the screen using the Pygame library to display the text to the screen.
