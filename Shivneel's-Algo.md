@@ -21,3 +21,4 @@ To display the variables to the screen, I used the Pygame library like so at the
     SCREEN.blit(text, textRect)
 ```
 This code will display the playerVelY and playerY at the bottom of the screen. To change the location at which the variables are displayed, change the textRect.center parameters. To display more variables, alter the string named "text" by including more variables.
+![](https://raw.githubusercontent.com/UCMercedACM/video-game-cnn/Shivneel/Flappy.png)
