@@ -24,4 +24,4 @@ while True:
 ```
 To display a circle around the bird model in the game, pygame.draw library is utilized. 'pygame.draw.circle()' takes in parameters of 'circle(surface, color, center, radius, width=0)' (https://www.pygame.org/docs/ref/draw.html#pygame.draw.circle) 
 In the code, a new variable named 'spriteTracker' draws a circle over the SCREEN surface (the main surface of the playable game), with a color selection of red (rgb (255,0,0)). The coords of the circle are that of the player positions (x,y) respectively. the '+ 15' was added to surround the bird model better and the radius and width of 16 were choosen for the same reason. 
-'spriteTracker = pygame.draw.circle(SCREEN, (255,0,0),(playerx + 15,playery + 15),16,16)'  
+``` spriteTracker = pygame.draw.circle(SCREEN, (255,0,0),(playerx + 15,playery + 15),16,16) ```
